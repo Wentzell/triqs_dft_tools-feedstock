@@ -37,11 +37,7 @@ requirements:
     - numpy
     - python
   run:
-    - {{ pin_compatible("triqs", max_pin="x.x") }}
     - {{ pin_compatible("triqs_dftkit", max_pin="x.x") }}
-    - {{ mpi }}
-    - libblas
-    - liblapack
     - python
 
 test:
