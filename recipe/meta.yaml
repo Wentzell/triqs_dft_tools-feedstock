@@ -9,7 +9,7 @@ source:
   sha256: 377c5f076f30fcfbbfab5f216c1b12d7fe63bb665cb02977b5237d0480162be5
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win or py<30]
   # Boost is header-only here; libboost-devel provides BoostConfig.cmake for
   # find_package(Boost) under CMP0167, but its compiled-lib run_export is not needed.
